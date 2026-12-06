@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кожоховская сельская библиотека</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">📖 Кожоховская <span>библиотека</span></div>
+      <nav class="nav">
+        <a href="#catalog">Каталог книг</a>
+        <a href="#about">О библиотеке</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge">✨ Читальный зал и абонемент</div>
+      <h1>Добро пожаловать в Кожоховскую сельскую библиотеку</h1>
+      <p>Уютное пространство для любителей чтения всех возрастов: русская и мировая классика, фантастика, краеведение, детские сказки и полезная литература.</p>
+
+      <div class="controls">
+        <div class="search-sort-row">
+          <input type="text" id="searchInput" placeholder="🔍 Поиск по названию, автору или описанию..." />
+          
+          <select id="sortSelect" aria-label="Сортировка книг">
+            <option value="default">Порядок: по умолчанию</option>
+            <option value="asc">По алфавиту (А → Я)</option>
+            <option value="desc">По алфавиту (Я → А)</option>
+          </select>
+        </div>
+
+        <div class="filters-row">
+          <div class="filters">
+            <button class="filter-btn active" data-genre="all">Все книги</button>
+            <button class="filter-btn" data-genre="classic">Классика</button>
+            <button class="filter-btn" data-genre="scifi">Фантастика</button>
+            <button class="filter-btn" data-genre="children">Детям и подросткам</button>
+            <button class="filter-btn" data-genre="detective">Детективы и приключения</button>
+            <button class="filter-btn" data-genre="science">Наука и кругозор</button>
+          </div>
+          <div class="counter" id="booksCounter">Найдено книг: 42</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="books-grid"></section>
+
+    <section id="about" class="about">
+      <h2>О Кожоховской сельской библиотеке</h2>
+      <p>Наш книжный фонд открыт для каждого жителя. В каталоге собраны проверенные временем произведения и современные бестселлеры — выбирайте книгу по душе, используйте поиск или сортируйте список по алфавиту.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Кожоховская сельская библиотека. Читайте с удовольствием!</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
